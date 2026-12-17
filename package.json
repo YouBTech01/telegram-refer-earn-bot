@@ -1,0 +1,21 @@
+{
+  "name": "telegram-refer-earn-bot",
+  "version": "1.0.0",
+  "description": "Telegram Refer & Earn Bot with configurable admin panel (Node.js + Telegraf + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/test-logic.js",
+    "reset-password": "node scripts/reset-password.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.0.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "telegraf": "^4.16.3"
+  }
+}

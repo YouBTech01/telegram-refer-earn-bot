@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600" role="img" aria-label="Telegram bot screens">
+  <style>
+    .t{font-family:Inter,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .b{fill:#f1f1f1}
+    @keyframes tap{0%,70%,100%{fill:#ececec}80%,90%{fill:#cfcfcf}}
+    .tap{animation:tap 4s ease-in-out infinite}
+    @keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .m{opacity:0;animation:fadein .6s ease-out forwards}
+  </style>
+  <rect x="1" y="1" width="1098" height="598" rx="16" fill="#fff" stroke="#e6e6e6" stroke-width="2"/>
+  <text class="t" x="40" y="54" font-size="26" font-weight="800" fill="#0a0a0a">Inside Telegram · inline buttons only</text>
+
+  <!-- phone 1: gate -->
+  <g transform="translate(40,90)">
+    <rect width="320" height="470" rx="28" fill="#fafafa" stroke="#0a0a0a" stroke-width="3"/>
+    <rect x="0" y="0" width="320" height="56" rx="28" fill="#0a0a0a"/><rect x="0" y="30" width="320" height="26" fill="#0a0a0a"/>
+    <text class="t" x="24" y="35" font-size="17" font-weight="700" fill="#fff">Refer &amp; Earn Bot</text>
+    <g class="m" style="animation-delay:.2s"><rect x="20" y="76" width="250" height="148" rx="14" class="b"/>
+      <text class="t" font-size="15" fill="#0a0a0a"><tspan x="36" y="104" font-weight="800">Welcome, Aarav!</tspan><tspan x="36" y="130">Earn coins for every friend</tspan><tspan x="36" y="150">you invite. To start, please</tspan><tspan x="36" y="170">join our channel and tap</tspan><tspan x="36" y="190">Recheck.</tspan></text></g>
+    <g class="t" font-size="15" font-weight="700" text-anchor="middle">
+      <g class="m" style="animation-delay:.6s"><rect x="20" y="240" width="280" height="44" rx="10" fill="#ececec"/><text x="160" y="268">📢 Join Channel</text></g>
+      <g class="m" style="animation-delay:.8s"><rect class="tap" x="20" y="292" width="280" height="44" rx="10" fill="#ececec"/><text x="160" y="320">✅ I Have Joined – Recheck</text></g>
+    </g>
+    <text class="t" x="160" y="440" font-size="14" fill="#6b6b6b" text-anchor="middle">1 · Mandatory channel check</text>
+  </g>
+
+  <!-- phone 2: main menu / refer -->
+  <g transform="translate(390,90)">
+    <rect width="320" height="470" rx="28" fill="#fafafa" stroke="#0a0a0a" stroke-width="3"/>
+    <rect x="0" y="0" width="320" height="56" rx="28" fill="#0a0a0a"/><rect x="0" y="30" width="320" height="26" fill="#0a0a0a"/>
+    <text class="t" x="24" y="35" font-size="17" font-weight="700" fill="#fff">Refer &amp; Earn Bot</text>
+    <g class="m" style="animation-delay:.4s"><rect x="20" y="76" width="270" height="190" rx="14" class="b"/>
+      <text class="t" font-size="15" fill="#0a0a0a"><tspan x="36" y="104" font-weight="800">👥 Refer &amp; Earn</tspan><tspan x="36" y="130">Your link</tspan><tspan x="36" y="150" font-family="monospace" font-size="13">t.me/YourBot?start=rk3f9a</tspan><tspan x="36" y="180">Referrals: 12 · Successful: 9</tspan><tspan x="36" y="200">Earned: 247.5 🪙</tspan><tspan x="36" y="220">Commission: 22.5 🪙</tspan><tspan x="36" y="244">Reward: 25 🪙 · Commission: 10%</tspan></text></g>
+    <g class="t" font-size="15" font-weight="700" text-anchor="middle">
+      <g class="m" style="animation-delay:.8s"><rect x="20" y="282" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="309">📋 Copy Referral Link</text></g>
+      <g class="m" style="animation-delay:1s"><rect x="20" y="332" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="359">📤 Share Referral Link</text></g>
+      <g class="m" style="animation-delay:1.2s"><rect x="20" y="382" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="409">🏠 Main Menu</text></g>
+    </g>
+    <text class="t" x="160" y="440" font-size="14" fill="#6b6b6b" text-anchor="middle">2 · Refer &amp; Earn</text>
+  </g>
+
+  <!-- phone 3: wallet -->
+  <g transform="translate(740,90)">
+    <rect width="320" height="470" rx="28" fill="#fafafa" stroke="#0a0a0a" stroke-width="3"/>
+    <rect x="0" y="0" width="320" height="56" rx="28" fill="#0a0a0a"/><rect x="0" y="30" width="320" height="26" fill="#0a0a0a"/>
+    <text class="t" x="24" y="35" font-size="17" font-weight="700" fill="#fff">Refer &amp; Earn Bot</text>
+    <g class="m" style="animation-delay:.6s"><rect x="20" y="76" width="270" height="178" rx="14" class="b"/>
+      <text class="t" font-size="15" fill="#0a0a0a"><tspan x="36" y="104" font-weight="800">💰 Wallet</tspan><tspan x="36" y="130">Available: 3,420 🪙 (₹34.20)</tspan><tspan x="36" y="152">Total earned: 5,100 🪙</tspan><tspan x="36" y="174">Withdrawn: 1,200 🪙</tspan><tspan x="36" y="196">Pending: ₹5.00</tspan><tspan x="36" y="222">UPI: ar••v@okaxis</tspan></text></g>
+    <g class="t" font-size="15" font-weight="700" text-anchor="middle">
+      <g class="m" style="animation-delay:1s"><rect x="20" y="270" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="297">🏦 Set UPI ID for Withdrawal</text></g>
+      <g class="m" style="animation-delay:1.2s"><rect x="20" y="320" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="347">📊 Coin Conversion Rates</text></g>
+      <g class="m" style="animation-delay:1.4s"><rect class="tap" x="20" y="370" width="280" height="42" rx="10" fill="#ececec"/><text x="160" y="397">💸 Payment Request</text></g>
+    </g>
+    <text class="t" x="160" y="440" font-size="14" fill="#6b6b6b" text-anchor="middle">3 · Wallet &amp; withdrawals</text>
+  </g>
+</svg>

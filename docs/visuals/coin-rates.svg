@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="Coin to rupee conversion">
+  <style>
+    .t{font-family:Inter,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes grow{to{transform:scaleX(1)}}
+  </style>
+  <rect x="1" y="1" width="1098" height="518" rx="16" fill="#fff" stroke="#e6e6e6" stroke-width="2"/>
+  <text class="t" x="40" y="54" font-size="26" font-weight="800" fill="#0a0a0a">Coin conversion · 100 coins = ₹1</text>
+  <text class="t" x="40" y="80" font-size="15" fill="#6b6b6b">Bar length on a log scale. The bot shows this same table in Wallet → Coin Conversion Rates.</text>
+  <g class="t" font-size="18">
+    <!-- rows start y=110, step 44; label x=40..170 ; bars from 190; max width 640 -->
+    <g><text x="170" y="146" text-anchor="end" font-weight="700">100</text><rect class="bar" x="190" y="124" width="128" height="30" rx="6" fill="#ca8a04" style="animation-delay:.0s"/><text x="870" y="146" font-weight="800">₹1</text></g>
+    <g><text x="170" y="190" text-anchor="end" font-weight="700">500</text><rect class="bar" x="190" y="168" width="237" height="30" rx="6" fill="#ca8a04" style="animation-delay:.1s"/><text x="870" y="190" font-weight="800">₹5</text></g>
+    <g><text x="170" y="234" text-anchor="end" font-weight="700">1,000</text><rect class="bar" x="190" y="212" width="280" height="30" rx="6" fill="#ca8a04" style="animation-delay:.2s"/><text x="870" y="234" font-weight="800">₹10</text></g>
+    <g><text x="170" y="278" text-anchor="end" font-weight="700">2,500</text><rect class="bar" x="190" y="256" width="352" height="30" rx="6" fill="#0a0a0a" style="animation-delay:.3s"/><text x="870" y="278" font-weight="800">₹25</text><text x="900" y="278" font-size="14" fill="#15803d" font-weight="700">minimum withdrawal</text></g>
+    <g><text x="170" y="322" text-anchor="end" font-weight="700">5,000</text><rect class="bar" x="190" y="300" width="395" height="30" rx="6" fill="#ca8a04" style="animation-delay:.4s"/><text x="870" y="322" font-weight="800">₹50</text></g>
+    <g><text x="170" y="366" text-anchor="end" font-weight="700">10,000</text><rect class="bar" x="190" y="344" width="438" height="30" rx="6" fill="#ca8a04" style="animation-delay:.5s"/><text x="870" y="366" font-weight="800">₹100</text></g>
+    <g><text x="170" y="410" text-anchor="end" font-weight="700">25,000</text><rect class="bar" x="190" y="388" width="510" height="30" rx="6" fill="#ca8a04" style="animation-delay:.6s"/><text x="870" y="410" font-weight="800">₹250</text></g>
+    <g><text x="170" y="454" text-anchor="end" font-weight="700">50,000</text><rect class="bar" x="190" y="432" width="553" height="30" rx="6" fill="#ca8a04" style="animation-delay:.7s"/><text x="870" y="454" font-weight="800">₹500</text></g>
+    <g><text x="170" y="498" text-anchor="end" font-weight="700">1,00,000</text><rect class="bar" x="190" y="476" width="596" height="30" rx="6" fill="#ca8a04" style="animation-delay:.8s"/><text x="870" y="498" font-weight="800">₹1,000</text></g>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540" role="img" aria-label="System architecture">
+  <style>
+    .t{font-family:Inter,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .flow{stroke-dasharray:8 7;animation:dash 1.4s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-30}}
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a0a0a"/></marker></defs>
+  <rect x="1" y="1" width="1098" height="538" rx="16" fill="#fff" stroke="#e6e6e6" stroke-width="2"/>
+  <text class="t" x="40" y="54" font-size="26" font-weight="800" fill="#0a0a0a">Architecture</text>
+  <!-- left -->
+  <g class="t" text-anchor="middle">
+    <rect x="40" y="120" width="170" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/><text x="125" y="156" font-size="19" font-weight="800">Telegram</text><text x="125" y="180" font-size="15" fill="#6b6b6b">users</text>
+    <rect x="40" y="260" width="170" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/><text x="125" y="296" font-size="19" font-weight="800">Bot API</text><text x="125" y="320" font-size="15" fill="#6b6b6b">polling / webhook</text>
+  </g>
+  <path class="flow" d="M125 202 L125 258" stroke="#0a0a0a" stroke-width="2.5" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path class="flow" d="M212 300 L330 300" stroke="#0a0a0a" stroke-width="2.5" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+  <!-- app -->
+  <rect x="332" y="100" width="520" height="340" rx="16" fill="#fafafa" stroke="#0a0a0a" stroke-width="2.5"/>
+  <text class="t" x="356" y="134" font-size="18" font-weight="800">Node.js app · server.js</text>
+  <g class="t">
+    <rect x="356" y="154" width="236" height="104" rx="12" fill="#fff" stroke="#d4d4d4" stroke-width="2"/>
+    <text x="374" y="184" font-size="17" font-weight="800">bot/</text><text x="374" y="208" font-size="14" fill="#6b6b6b">Telegraf handlers, inline</text><text x="374" y="228" font-size="14" fill="#6b6b6b">keyboards, referral engine</text>
+    <rect x="612" y="154" width="216" height="104" rx="12" fill="#fff" stroke="#d4d4d4" stroke-width="2"/>
+    <text x="630" y="184" font-size="17" font-weight="800">admin/</text><text x="630" y="208" font-size="14" fill="#6b6b6b">REST API, sessions,</text><text x="630" y="228" font-size="14" fill="#6b6b6b">CSRF, rate limiting</text>
+    <rect x="356" y="274" width="472" height="70" rx="12" fill="#fff" stroke="#ca8a04" stroke-width="2.5"/>
+    <text x="374" y="302" font-size="17" font-weight="800">services/</text><text x="374" y="326" font-size="14" fill="#6b6b6b">ledger · withdrawals · settings · secrets · backup · money · audit</text>
+    <rect x="356" y="360" width="472" height="60" rx="12" fill="#fff" stroke="#d4d4d4" stroke-width="2"/>
+    <text x="374" y="396" font-size="17" font-weight="800">database/  <tspan font-weight="400" font-size="14" fill="#6b6b6b">better-sqlite3 · IMMEDIATE transactions</tspan></text>
+  </g>
+  <path class="flow" d="M474 260 L474 272" stroke="#0a0a0a" stroke-width="2.5" fill="none"/>
+  <path class="flow" d="M720 260 L720 272" stroke="#0a0a0a" stroke-width="2.5" fill="none"/>
+  <path class="flow" d="M590 346 L590 358" stroke="#0a0a0a" stroke-width="2.5" fill="none"/>
+  <!-- right -->
+  <g class="t" text-anchor="middle">
+    <rect x="890" y="120" width="170" height="80" rx="14" fill="#0a0a0a"/><text x="975" y="156" font-size="19" font-weight="800" fill="#fff">Admin</text><text x="975" y="180" font-size="15" fill="#d4d4d4">browser</text>
+    <rect x="890" y="260" width="170" height="80" rx="14" fill="#fff" stroke="#0a0a0a" stroke-width="2.5"/><text x="975" y="296" font-size="19" font-weight="800">public/</text><text x="975" y="320" font-size="15" fill="#6b6b6b">HTML · CSS · JS</text>
+  </g>
+  <path class="flow" d="M975 202 L975 258" stroke="#0a0a0a" stroke-width="2.5" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path class="flow" d="M890 300 C870 300 870 206 830 206" stroke="#0a0a0a" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <!-- data -->
+  <rect x="332" y="468" width="520" height="52" rx="12" fill="#0a0a0a"/>
+  <text class="t" x="592" y="499" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">data/  ·  bot.sqlite  ·  backups/  ·  secret.key  ·  session.key</text>
+  <path class="flow" d="M592 422 L592 466" stroke="#0a0a0a" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+</svg>

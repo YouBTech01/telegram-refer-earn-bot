@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540" role="img" aria-label="Coins earned versus referrals">
+  <style>
+    .t{font-family:Inter,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 3s ease-out .3s forwards}
+    .draw2{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 3s ease-out .8s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes pop{0%,60%{opacity:0}100%{opacity:1}}
+    .pop{opacity:0;animation:pop 4s ease-out forwards}
+  </style>
+  <rect x="1" y="1" width="1098" height="538" rx="16" fill="#fff" stroke="#e6e6e6" stroke-width="2"/>
+  <text class="t" x="40" y="54" font-size="26" font-weight="800" fill="#0a0a0a">Coins earned vs referrals</text>
+  <text class="t" x="40" y="80" font-size="15" fill="#6b6b6b">Example: each direct referral later refers 4 users (so you earn 10 coins commission on top of 25).</text>
+  <!-- grid: plot x 110..1010, y 440..130. xmax 120 (7.5px/ref), ymax 4500 (.0689px/coin => 310/4500) -->
+  <g stroke="#ececec" stroke-width="1.5">
+    <line x1="110" y1="440" x2="1010" y2="440"/><line x1="110" y1="371" x2="1010" y2="371"/><line x1="110" y1="302" x2="1010" y2="302"/><line x1="110" y1="233" x2="1010" y2="233"/><line x1="110" y1="164" x2="1010" y2="164"/>
+  </g>
+  <g class="t" font-size="14" fill="#6b6b6b" text-anchor="end">
+    <text x="98" y="445">0</text><text x="98" y="376">1,000</text><text x="98" y="307">2,000</text><text x="98" y="238">3,000</text><text x="98" y="169">4,000</text>
+  </g>
+  <g class="t" font-size="14" fill="#6b6b6b" text-anchor="start">
+    <text x="1022" y="445">₹0</text><text x="1022" y="376">₹10</text><text x="1022" y="307">₹20</text><text x="1022" y="238">₹30</text><text x="1022" y="169">₹40</text>
+  </g>
+  <g class="t" font-size="14" fill="#6b6b6b" text-anchor="middle">
+    <text x="110" y="464">0</text><text x="260" y="464">20</text><text x="410" y="464">40</text><text x="560" y="464">60</text><text x="710" y="464">80</text><text x="860" y="464">100</text><text x="1010" y="464">120</text>
+    <text x="560" y="496" font-size="15" fill="#0a0a0a">Direct referrals</text>
+  </g>
+  <!-- min withdrawal line y for 2500 = 440-2500*.06889=267.8 -->
+  <line x1="110" y1="268" x2="1010" y2="268" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 6"/>
+  <text class="t" x="118" y="258" font-size="14" font-weight="700" fill="#b91c1c">Minimum withdrawal · 2,500 coins = ₹25</text>
+  <!-- direct: 25n => at 120: 3000 -> y=440-206.7=233.3 ; x=1010 -->
+  <path class="draw" d="M110 440 L1010 233" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round"/>
+  <!-- with commission 35n => at 120: 4200 -> y=440-289.3=150.7 -->
+  <path class="draw2" d="M110 440 L1010 151" fill="none" stroke="#ca8a04" stroke-width="4" stroke-linecap="round"/>
+  <!-- intersections: commission n=71.4 -> x=110+535.7=645.7 ; direct n=100 -> x=860 -->
+  <g class="pop">
+    <circle cx="646" cy="268" r="8" fill="#ca8a04" stroke="#fff" stroke-width="3"/>
+    <text class="t" x="646" y="298" font-size="15" font-weight="800" fill="#ca8a04" text-anchor="middle">~72 referrals</text>
+    <circle cx="860" cy="268" r="8" fill="#0a0a0a" stroke="#fff" stroke-width="3"/>
+    <text class="t" x="860" y="298" font-size="15" font-weight="800" fill="#0a0a0a" text-anchor="middle">100 referrals</text>
+  </g>
+  <!-- legend -->
+  <g class="t" font-size="15">
+    <rect x="700" y="110" width="22" height="5" rx="2" fill="#0a0a0a"/><text x="730" y="117" fill="#0a0a0a">Direct reward only (25 per referral)</text>
+    <rect x="700" y="132" width="22" height="5" rx="2" fill="#ca8a04"/><text x="730" y="139" fill="#0a0a0a">Reward + 10% lifetime commission</text>
+  </g>
+</svg>

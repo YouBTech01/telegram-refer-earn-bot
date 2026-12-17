@@ -1,0 +1,39 @@
+{
+  "settings": {
+    "bot_token": "",
+    "bot_username": "",
+    "bot_enabled": "true",
+    "bot_mode": "polling",
+    "webhook_url": "",
+    "webhook_secret": "",
+    "channel_username": "",
+    "channel_invite_url": "",
+    "support_username": "",
+    "referral_reward": "25",
+    "commission_percent": "10",
+    "coins_per_rupee": "100",
+    "min_withdrawal": "25",
+    "max_withdrawal": "1000",
+    "membership_recheck_minutes": "10",
+    "suspicious_burst_per_hour": "15"
+  },
+  "texts": {
+    "text_welcome": "👋 <b>Welcome, {first_name}!</b>\n\nEarn <b>{reward} 🪙 ({reward_inr})</b> for every friend you refer, plus a <b>{commission}% lifetime commission</b> on their referral rewards.\n\nTo get started, join our official channel below and tap <b>I Have Joined – Recheck</b>.",
+    "text_subscription_instructions": "📢 <b>Channel Subscription Required</b>\n\nPlease join {channel} to unlock the bot and start earning.\n\n1. Tap <b>📢 Join Channel</b>\n2. Join the channel\n3. Tap <b>✅ I Have Joined – Recheck</b>",
+    "text_not_joined": "❌ <b>Subscription Not Found</b>\n\nYou haven't joined {channel} yet. Please join the channel first, then tap <b>✅ I Have Joined – Recheck</b>.",
+    "text_main_menu": "🏠 <b>Main Menu</b>\n\nWelcome, {first_name}! Choose an option below:",
+    "text_referral_instructions": "Share your personal link with friends. Once they join using your link and verify their channel membership, you earn <b>{reward} 🪙 ({reward_inr})</b> instantly, plus <b>{commission}%</b> lifetime commission on their referrals.",
+    "text_wallet_info": "Your coins are credited automatically and tracked in an immutable ledger. Set your UPI ID to withdraw anytime once you reach <b>₹{min_withdrawal} ({min_withdrawal_coins} 🪙)</b>.",
+    "text_withdrawal_instructions": "Select an amount to withdraw to your saved UPI ID. Coins are reserved immediately and processed by an admin.",
+    "text_help_intro": "❓ <b>Help &amp; Support</b>\n\nSelect a topic below to learn how everything works:",
+    "text_help_how_it_works": "🤖 <b>How Does This Bot Work?</b>\n\n1. Join our official channel to activate your account.\n2. Share your unique referral link with friends.\n3. Earn <b>{reward} 🪙</b> when each friend joins and verifies.\n4. Earn <b>{commission}%</b> lifetime commission whenever your referrals invite others.\n5. Withdraw your balance via UPI starting at <b>₹{min_withdrawal}</b>.",
+    "text_help_how_to_earn": "🪙 <b>How to Earn Coins?</b>\n\n• <b>Direct Referrals:</b> Earn <b>{reward} 🪙 ({reward_inr})</b> per verified friend.\n• <b>Lifetime Commission:</b> Earn <b>{commission}% ({example_commission} 🪙)</b> every time your direct referrals earn a referral reward.\n\nRate: <b>{coins_per_rupee} 🪙 = ₹1</b>.",
+    "text_help_how_to_refer": "👥 <b>How to Refer Friends?</b>\n\nOpen <b>👥 Refer &amp; Earn</b> from the main menu, copy or share your personal link, and send it to friends.\n\nYour friend must open the bot using your link and join {channel} for the referral to count.",
+    "text_help_commission": "💸 <b>How Does Lifetime Commission Work?</b>\n\nYou earn a <b>{commission}% lifetime commission</b> on every referral reward earned by users you directly referred (1 level only).\n\n<b>Example:</b>\n• You (A) refer User B.\n• User B refers User C and earns <b>{reward} 🪙</b>.\n• You (A) automatically receive <b>{example_commission} 🪙</b>.\n• If User C refers User D, B earns commission — not A.",
+    "text_help_how_to_withdraw": "🏦 <b>How to Withdraw Money?</b>\n\n1. Open <b>💰 Wallet</b> and set your UPI ID (e.g. <code>name@bank</code>).\n2. Open <b>💸 Payment Request</b>.\n3. Choose a preset amount, Max, or enter a custom whole-rupee amount.\n4. Confirm your request. You will be notified in Telegram when it is approved and paid.",
+    "text_help_min_withdrawal": "📏 <b>Minimum Withdrawal Requirements</b>\n\n• <b>Minimum:</b> ₹{min_withdrawal} ({min_withdrawal_coins} 🪙)\n• <b>Maximum:</b> ₹{max_withdrawal} per request\n• <b>Conversion Rate:</b> {coins_per_rupee} 🪙 = ₹1\n• A valid UPI ID must be saved in your Wallet.",
+    "text_help_contact_support": "💬 <b>Contact Support</b>\n\nNeed help with a referral or withdrawal? Reach out to our support team ({support}) using the button below.",
+    "text_maintenance": "🛠️ <b>Bot Under Maintenance</b>\n\nWe are currently performing scheduled maintenance. Please try again shortly.",
+    "text_blocked": "🚫 <b>Account Blocked</b>\n\nYour account has been restricted by an administrator. Contact {support} if you believe this is a mistake."
+  }
+}
